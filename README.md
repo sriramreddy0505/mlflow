@@ -28,6 +28,10 @@ git clone https://github.com/sriramreddy0505/mlflow.git
 
 cd mlflow
 
+source ~/venvs/mlflow/bin/activate
+
+mlflow ui
+
 git add .
 
 git commit -m "message"
