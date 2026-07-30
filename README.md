@@ -7,30 +7,24 @@ sudo apt update
 
 sudo apt install python3-pip -y
 
-sudo apt install python3-venv -y
+python3 -m venv .venv
 
-source venv/bin/activate
-python3 -m venv ~/venvs/mlflow
-source ~/venvs/mlflow/bin/activate
-```
+source .venv/bin/activate
 
-* Step 2: Setup MLFlow
-```
 pip install mlflow
 ```
 
-* Step 3: Execution Flow
+* Step 2: Execution Flow
 ```
-git config --global user.email "sriramreddy0505@gmail.com"
-git config --global user.name "Sriram"
-
 git clone https://github.com/sriramreddy0505/mlflow.git 
 
 cd mlflow
 
-source ~/venvs/mlflow/bin/activate
+source .venv/bin/activate
 
 mlflow ui
+
+* Step 3: Push changes to GitHub  
 
 git add .
 
@@ -45,3 +39,13 @@ https://platform.openai.com/home
 https://developers.openai.com/
 
 export OPENAI_API_KEY=""
+
+# local inspection
+```
+mlflow ui --backend-store-uri sqlite:///mlflow.db --default-artifact-root ./mlruns --host localhost --port 5000
+```
+
+# production
+```
+mlflow server --backend-store-uri postgresql://user:pass@host/db --default-artifact-root s3://my-bucket/mlflow --host 0.0.0.0 --port 5000
+```
