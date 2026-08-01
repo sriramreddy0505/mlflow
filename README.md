@@ -2,7 +2,7 @@
 This project is intended to experiment AI/ML Stuff.
 
 # Environment Setup
-* Step 1: Check Python status
+* Step 1: Open WSL Ubuntu and Check Python status 
 ```
 python3 --version
 ```
