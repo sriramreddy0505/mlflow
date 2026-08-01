@@ -51,3 +51,6 @@ export OPENAI_API_KEY=""
 local inspection : mlflow ui --backend-store-uri sqlite:///mlflow.db --default-artifact-root ./mlruns --host localhost --port 5000
 
 production: mlflow server --backend-store-uri postgresql://user:pass@host/db --default-artifact-root s3://my-bucket/mlflow --host 0.0.0.0 --port 5000
+
+git config --global user.email "sriramreddy0505@gmail.com"
+git config --global user.name "Sriram"
