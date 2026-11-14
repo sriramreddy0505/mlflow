@@ -1,6 +1,9 @@
 # Title
 This project is intended to experiment AI/ML Stuff.
 
+# TechStack
+Excel, PowerBI, SQL, MLFlow
+
 # Environment Setup
 * Step 1: Open WSL Ubuntu and Check Python status 
 ```
